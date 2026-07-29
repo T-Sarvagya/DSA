@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/T-Sarvagya/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/T-Sarvagya/DSA/tree/main/0027-remove-element/) | Easy |
+| [0141-linked-list-cycle](https://github.com/T-Sarvagya/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -33,9 +34,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/T-Sarvagya/DSA/tree/main/0076-minimum-window-substring/) | Hard |
+| [0141-linked-list-cycle](https://github.com/T-Sarvagya/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/T-Sarvagya/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/T-Sarvagya/DSA/tree/main/0076-minimum-window-substring/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/T-Sarvagya/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
