@@ -43,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/T-Sarvagya/DSA/tree/main/0076-minimum-window-substring/) | Hard |
+| [0412-fizz-buzz](https://github.com/T-Sarvagya/DSA/tree/main/0412-fizz-buzz/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -50,5 +51,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/T-Sarvagya/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [1929-concatenation-of-array](https://github.com/T-Sarvagya/DSA/tree/main/1929-concatenation-of-array/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/T-Sarvagya/DSA/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
