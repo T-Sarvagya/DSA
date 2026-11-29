@@ -1,19 +1,19 @@
 class Solution {
     public List<String> fizzBuzz(int n) {
-        List<String> ans = new ArrayList<>();
+        String[] ans = new String[n];
 
         for(int i=1; i<=n; i++){
             if(i%3 == 0 && i%5 == 0){
-                ans.add("FizzBuzz");
+                ans[i-1] = "FizzBuzz";
             } else if(i%3 == 0){
-                ans.add("Fizz");
+                ans[i-1] = "Fizz";
             } else if(i%5 == 0){
-                ans.add("Buzz");
+                ans[i-1] = "Buzz";
             } else{
-                ans.add(Integer.toString(i));
+                ans[i-1] = Integer.toString(i);
             }
         }
 
-        return ans;
+        return new ArrayList<>(Arrays.asList(ans));
     }
 }
