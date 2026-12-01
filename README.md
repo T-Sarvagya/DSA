@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/T-Sarvagya/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/T-Sarvagya/DSA/tree/main/0027-remove-element/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/T-Sarvagya/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0217-contains-duplicate](https://github.com/T-Sarvagya/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/T-Sarvagya/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/T-Sarvagya/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/T-Sarvagya/DSA/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/T-Sarvagya/DSA/tree/main/0001-two-sum/) | Easy |
 | [0076-minimum-window-substring](https://github.com/T-Sarvagya/DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0141-linked-list-cycle](https://github.com/T-Sarvagya/DSA/tree/main/0141-linked-list-cycle/) | Easy |
+| [0217-contains-duplicate](https://github.com/T-Sarvagya/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/T-Sarvagya/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -69,4 +71,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/T-Sarvagya/DSA/tree/main/1672-richest-customer-wealth/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0217-contains-duplicate](https://github.com/T-Sarvagya/DSA/tree/main/0217-contains-duplicate/) | Easy |
 <!---LeetCode Topics End-->
