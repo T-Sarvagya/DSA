@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/T-Sarvagya/DSA/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/T-Sarvagya/DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/T-Sarvagya/DSA/tree/main/0027-remove-element/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/T-Sarvagya/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/T-Sarvagya/DSA/tree/main/0001-two-sum/) | Easy |
 | [0076-minimum-window-substring](https://github.com/T-Sarvagya/DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0141-linked-list-cycle](https://github.com/T-Sarvagya/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/T-Sarvagya/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
